@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="item">
+    <div class="img">
+      <img src="doctor.png" alt="doctor Image">
+    </div>
+
+    <form>
+      <div class="form">
+        <h1>Doctor Appointment Form</h1>
+        <hr color="red">
+
+        <table>
+          <tr>
+            <td><p>Appointment Date</p></td>
+            <td colspan="2"><input type="date" name="date"></td>
+          </tr>
+
+          <tr>
+            <td><p>Appointment Time</p></td>
+            <td colspan="2"><input type="time" name="time"></td>
+          </tr>
+
+          <tr>
+            <td><p>Name</p></td>
+            <td><input type="text" placeholder="First"></td>
+            <td><input type="text" placeholder="Last"></td>
+          </tr>
+
+          <tr>
+            <td><p>Gender</p></td>
+            <td colspan="2">
+              <label>Male</label><input type="radio" value="Male" name="Gen">
+              <label>Female</label><input type="radio" checked value="Female" name="Gen">
+            </td>
+          </tr>
+
+          <tr>
+            <td><p>Phone</p></td>
+            <td colspan="2"><input type="tel" placeholder="####"></td>
+          </tr>
+
+          <tr>
+            <td><p>Address</p></td>
+            <td><input type="text" placeholder="city"></td>
+            <td><input type="text" placeholder="state"></td>
+          </tr>
+
+          <tr>
+            <td><p>Your Query</p></td>
+            <td colspan="2"><textarea name="comments" cols="35" rows="3"></textarea></td>
+          </tr>
+
+          <tr class="top">
+            <td><p>Appointment Type</p></td>
+            <td colspan="2">
+              <p>Select which appointment type(s) you require</p>
+              <input type="checkbox" checked>Cervix checkup<br>
+              <input type="checkbox" checked>Heart checkup<br>
+              <input type="checkbox">Eye check-up<br>
+              <input type="checkbox">Hearing Test
+            </td>
+          </tr>
+
+          <tr>
+            <td></td>
+            <td colspan="2"><input type="submit" value="Send"></td>
+          </tr>
+        </table>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
